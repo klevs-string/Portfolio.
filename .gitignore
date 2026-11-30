@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Vite cache
+.vite/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local database
+*.db
+*.db-shm
+*.db-wal
+
+# Logs
+npm-debug.log*
